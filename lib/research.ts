@@ -1,6 +1,7 @@
 export type Publication = {
   title: string
-  authors: string
+  /** Omitted for papers under review, where co-authors are not named. */
+  authors?: string
   affiliations: string[]
   venue: string
   year: string
@@ -21,7 +22,7 @@ export type Publication = {
 // Main research publications
 export const mainPublications: Publication[] = [
       {
-    title: "The Backdrop Exposes What the World Around an Agent Costs It",
+    title: "Exploring the Hidden Cost of the World Around AI Agents",
     authors: "Nusrat Jahan Lia; Shubhashis Roy Dipta",
     affiliations: ["University of Dhaka", "University of Maryland, Baltimore County"],
     venue: " ",
@@ -130,6 +131,41 @@ export const ongoingWork: OngoingWork[] = [
     summary:
       "Investigate trajectory-dependent confidence estimation in multi-step LLM agents by developing runtime monitors and adaptive controllers that use hidden-state and output-level signals for failure detection and compute-efficient execution.",
   }
+]
+
+// Under review — submitted papers. No links: OpenReview pages of anonymous submissions
+// are not public, so visitors would hit a login wall.
+export const underReviewPublications: Publication[] = [
+  {
+    title: "Knowing When a VLM Is Wrong Is Not Enough: When Does Extra Compute Help?",
+    affiliations: [],
+    venue: "Under review at CVPR 2027",
+    year: "2026",
+  },
+  {
+    title: "Not All Leaks Are Equal: Auditing Bengali Benchmark Contamination and Its Effect on Scores",
+    affiliations: [],
+    venue: "Under review at ACL Rolling Review (Oct 2026)",
+    year: "2026",
+  },
+  {
+    title: "LocalTurn: Native Multi-Turn Safety Evaluation in Emirati Arabic, Bangla, Sinhala, and Yoruba",
+    affiliations: [],
+    venue: "Under review at ACL Rolling Review (Oct 2026)",
+    year: "2026",
+  },
+  {
+    title: "From Perception to Preference: A Critical Survey of Multimodal Reward Models and Judges",
+    affiliations: [],
+    venue: "Under review at ACL Rolling Review (Oct 2026)",
+    year: "2026",
+  },
+  {
+    title: "AI Swarm Control",
+    affiliations: [],
+    venue: "Under review at AAAI 2027 Workshop (WMAC)",
+    year: "2026",
+  },
 ]
 
 // Contribution section - Digital health and adult attitude work

@@ -346,7 +346,7 @@ export default function HomePage() {
                     />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <p className="text-xs font-medium truncate">Secondary Reviewer</p>
+                    <p className="text-xs font-medium truncate">Reviewer</p>
                     <p className="text-xs text-muted-foreground truncate">ACL Rolling Review (ARR)</p>
                     <p className="text-xs text-muted-foreground">2026</p>
                   </div>
@@ -578,6 +578,45 @@ export default function HomePage() {
                     />
                   </div>
                   <p className="w-full text-[10px] font-medium text-center leading-tight line-clamp-2">Purdue University</p>
+                </div>
+
+                {/* Columbia University */}
+                <div className="flex flex-col items-center gap-1.5 p-1.5 border rounded min-w-0">
+                  <div className="w-10 h-10 flex-shrink-0 relative overflow-hidden rounded">
+                    <Image
+                      src="collab/columbia.png?height=48&width=48"
+                      alt="Columbia University"
+                      fill
+                      className="object-contain"
+                    />
+                  </div>
+                  <p className="w-full text-[10px] font-medium text-center leading-tight line-clamp-2">Columbia University</p>
+                </div>
+
+                {/* Yale University */}
+                <div className="flex flex-col items-center gap-1.5 p-1.5 border rounded min-w-0">
+                  <div className="w-10 h-10 flex-shrink-0 relative overflow-hidden rounded">
+                    <Image
+                      src="collab/yale.png?height=48&width=48"
+                      alt="Yale University"
+                      fill
+                      className="object-contain"
+                    />
+                  </div>
+                  <p className="w-full text-[10px] font-medium text-center leading-tight line-clamp-2">Yale University</p>
+                </div>
+
+                {/* Northwestern University */}
+                <div className="flex flex-col items-center gap-1.5 p-1.5 border rounded min-w-0">
+                  <div className="w-10 h-10 flex-shrink-0 relative overflow-hidden rounded">
+                    <Image
+                      src="collab/northwestern.png?height=48&width=48"
+                      alt="Northwestern University"
+                      fill
+                      className="object-contain"
+                    />
+                  </div>
+                  <p className="w-full text-[10px] font-medium text-center leading-tight line-clamp-2">Northwestern University</p>
                 </div>
 
               </div>

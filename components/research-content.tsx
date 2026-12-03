@@ -5,7 +5,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { FileText, ChevronDown, Github, Globe, Play } from "lucide-react"
 import { useState } from "react"
-import { mainPublications, contributionPublications } from "@/lib/research"
+import { mainPublications, underReviewPublications, contributionPublications } from "@/lib/research"
 
 // How many contribution entries show before the "See more" toggle.
 const CONTRIBUTIONS_PREVIEW_COUNT = 1
@@ -47,6 +47,16 @@ export function ResearchContent({ embedded = false }: { embedded?: boolean }) {
           <div className="space-y-3 sm:space-y-4">
             {mainPublications.map((pub, index) => (
               <MainPublicationItem key={index} pub={pub} selectedPoster={selectedPoster} setSelectedPoster={setSelectedPoster} formatAuthors={formatAuthors} />
+            ))}
+          </div>
+        </section>
+
+        {/* Under Review Section */}
+        <section className="mb-16">
+          <h2 className="text-sm sm:text-lg font-bold mb-4">Under Review</h2>
+          <div className="space-y-3">
+            {underReviewPublications.map((pub, index) => (
+              <ContributionItem key={index} pub={pub} selectedPoster={selectedPoster} setSelectedPoster={setSelectedPoster} formatAuthors={formatAuthors} />
             ))}
           </div>
         </section>
@@ -186,6 +196,7 @@ function PaperTitle({ pub }: any) {
 // Author list — collapsed behind a toggle on mobile, always shown from sm up.
 function AuthorList({ authors, formatAuthors }: any) {
   const [expanded, setExpanded] = useState(false)
+  if (!authors) return null
 
   return (
     <div className="text-[11px] sm:text-xs text-muted-foreground">

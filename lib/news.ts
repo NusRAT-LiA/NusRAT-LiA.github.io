@@ -15,21 +15,24 @@ export interface NewsItem {
 export const news: NewsItem[] = [
 
   {
+    date: "Dec 3, 2026",
+    content: [
+      { text: "AgentCollabBench", href: "https://arxiv.org/pdf/2605.08647", key: true },
+      { text: " will be presented at " },
+      { text: "NeurIPS", key: true },
+      { text: " in Atlanta on " },
+      { text: "December 11, 2026", key: true },
+      { text: "." }
+    ]
+  },
+
+  {
     date: "Oct 8, 2026",
     content: [
       { text: "Google DeepMind", key:true },
       {text:" invited "},
       { text: "AgentCollabBench", href: "https://arxiv.org/pdf/2605.08647", key: true },
       { text: " for an upcoming talk in San Francisco." }
-    ]
-  },
-  {
-    date: "Oct 6, 2026",
-    content: [
-      { text: "Microsoft" , key:true},
-      {text:" invited "},
-      { text: "AgentCollabBench", href: "https://arxiv.org/pdf/2605.08647", key: true },
-      { text: " for an upcoming talk." }
     ]
   },
 
