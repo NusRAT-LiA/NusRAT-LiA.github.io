@@ -690,7 +690,7 @@ export default function HomePage() {
               </p>
               
               <p className="mb-6">
-                And... I paint, play tennis, run a humanitarian organization, and I've started learning boxing!
+                And... I paint, play the piano, play tennis, run a humanitarian organization, and I've started learning boxing!
               </p>
             </div>
 
